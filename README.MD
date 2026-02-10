@@ -150,13 +150,6 @@ MIT License — feel free to use, modify, and learn from this project.
 ## Acknowledgments & Motivation
 
 Built to bridge **raw customer feedback** and **actionable product decisions**.
-Perfect portfolio piece for roles in:
-
-- Data Science
-- NLP Engineering
-- Product Analytics
-- AI-for-Business / Customer Insights
-
 ---
 
 **CSIS V1** — because the best product decisions start with really **listening** to users.
