@@ -150,6 +150,7 @@ MIT License — feel free to use, modify, and learn from this project.
 ## Acknowledgments & Motivation
 
 Built to bridge **raw customer feedback** and **actionable product decisions**.
+
 ---
 
 **CSIS V1** — because the best product decisions start with really **listening** to users.
